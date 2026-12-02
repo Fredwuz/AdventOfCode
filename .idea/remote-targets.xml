@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteTargetsManager">
+    <targets>
+      <target name="WSL - Ubuntu" type="wsl" uuid="0527b371-b76a-4414-9d17-d92b06045ec2">
+        <config>
+          <option name="distributionMsId" value="Ubuntu" />
+          <option name="projectRootOnTarget" value="{exitCode=0, timeout=false, cancelled=false, stdout=/tmp/tmp.KeOntC73ky&#10;, stderr=}/AdventOfCode" />
+        </config>
+        <ContributedStateBase type="RsLanguageRuntime">
+          <config>
+            <option name="cargoPath" value="/home/fredwuz/.cargo/bin/cargo" />
+            <option name="cargoVersion" value="1.100.1 (3acc79c0c 2026-11-05)" />
+            <option name="rustcPath" value="/home/fredwuz/.cargo/bin/rustc" />
+            <option name="rustcVersion" value="1.100.1 (20ddd0171 2026-11-25)" />
+          </config>
+        </ContributedStateBase>
+      </target>
+    </targets>
+  </component>
+</project>
