@@ -1,8 +1,11 @@
-use std::io;
+//use std::io;
+use std::io::{self, Write};
 use countmap::CountMap;
 
 fn main() -> io::Result<()> {
-    println!("START");
+    let mut stdout = io::stdout();
+    writeln!(stdout,"START")?;
+    stdout.flush()?;
     let lines = io::stdin().lines();
     let mut hits: CountMap<String> = CountMap::new();
     for line in lines {
@@ -22,8 +25,7 @@ fn main() -> io::Result<()> {
         //println!("Index: {}, Values: {}", hit.0, hit.1);
         result2 = result2 * hit.0.parse::<i32>().unwrap()
     }
-    println!("Result1: {}, Result2: {}", result1, result2);
-
-    println!("END");
+    writeln!(stdout, "Result1: {}, Result2: {}", result1, result2)?;
+    writeln!(stdout, "END")?;
     Ok(())
 }
